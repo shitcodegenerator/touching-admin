@@ -14,6 +14,7 @@ const TEXT_FIELDS = [
   'contactName',
   'city',
   'district',
+  'publicTitle',
   'section',
   'approximateLocation',
   'frontageWidth',
@@ -166,6 +167,9 @@ const submit = async () => {
         </el-form-item>
         <el-form-item label="行政區" prop="district">
           <el-input v-model="form.district" placeholder="如：中正區" />
+        </el-form-item>
+        <el-form-item label="公開標題（前台顯示為「縣市 行政區-標題」，留空則不顯示）" class="col-span-2">
+          <el-input v-model="form.publicTitle" maxlength="30" show-word-limit placeholder="如：飯店" />
         </el-form-item>
         <el-form-item label="地段">
           <el-input v-model="form.section" />

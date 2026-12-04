@@ -39,6 +39,7 @@ export interface LandPost {
   contactName: string
   city: string
   district: string
+  publicTitle?: string
   section?: string
   landNumbers?: string[]
   approximateLocation?: string

@@ -311,7 +311,9 @@ onMounted(fetchPosts)
 
         <el-table-column label="位置" min-width="140">
           <template #default="{ row }">
-            <div class="text-gray-700">{{ row.city }} {{ row.district }}</div>
+            <div class="text-gray-700">
+              {{ row.city }} {{ row.district }}<span v-if="row.publicTitle">-{{ row.publicTitle }}</span>
+            </div>
             <div v-if="row.section" class="text-xs text-gray-400">{{ row.section }}</div>
           </template>
         </el-table-column>
@@ -448,6 +450,10 @@ onMounted(fetchPosts)
             <div>
               <span class="text-gray-500 text-sm">位置</span>
               <p>{{ detailPost.city }} {{ detailPost.district }} {{ detailPost.section || '' }}</p>
+            </div>
+            <div v-if="detailPost.publicTitle">
+              <span class="text-gray-500 text-sm">公開標題</span>
+              <p>{{ detailPost.publicTitle }}</p>
             </div>
             <div v-if="detailPost.approximateLocation">
               <span class="text-gray-500 text-sm">概略位置</span>

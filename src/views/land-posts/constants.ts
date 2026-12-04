@@ -45,6 +45,7 @@ export const fieldLabelMap: Record<string, string> = {
   contactName: '聯絡人',
   city: '縣市',
   district: '行政區',
+  publicTitle: '公開標題',
   section: '地段',
   landNumbers: '地號',
   approximateLocation: '概略位置',
