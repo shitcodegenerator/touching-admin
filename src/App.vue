@@ -52,6 +52,13 @@ const logout = () => {
           土地審核
         </router-link>
         <router-link
+          to="/land-interests"
+          class="px-4 py-2 rounded text-sm font-medium transition-colors"
+          :class="route.path === '/land-interests' ? 'bg-blue-50 text-blue-600' : 'text-gray-600 hover:bg-gray-100'"
+        >
+          興趣諮詢
+        </router-link>
+        <router-link
           to="/security"
           class="px-4 py-2 rounded text-sm font-medium transition-colors"
           :class="route.path === '/security' ? 'bg-blue-50 text-blue-600' : 'text-gray-600 hover:bg-gray-100'"
